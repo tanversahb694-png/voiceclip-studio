@@ -29,7 +29,7 @@ hiddenimports += [
 ]
 
 # Bundle the project's assets (music/fonts) next to the exe's data.
-datas += [("assets", "assets")]
+if __import__("os").path.isdir("assets"): datas += [("assets", "assets")]
 
 block_cipher = None
 
