@@ -1,0 +1,33 @@
+# --- secrets / user config ---
+config.ini
+.env
+.streamlit/secrets.toml
+
+# --- python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# --- build artifacts ---
+build/
+dist/
+*.spec.bak
+
+# --- model + media cache ---
+models/
+.cache/
+*.mp4
+*.mov
+*.avi
+!assets/**/*.mp4
+work_tmp/
+output/
+
+# --- os / editor ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

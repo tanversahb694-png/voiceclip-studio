@@ -1,0 +1,5 @@
+# ---- Streamlit Cloud uses THIS file (rename/point to it) OR merge into requirements.txt ----
+# Streamlit Cloud reads requirements.txt at repo root, so these are the SAME core deps
+# plus streamlit. customtkinter is NOT needed on the web, but harmless.
+-r requirements.txt
+streamlit==1.39.0

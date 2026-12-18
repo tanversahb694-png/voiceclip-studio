@@ -1,0 +1,14 @@
+# ---- VoiceClip Studio : core dependencies ----
+# Pinned for a predictable build (desktop .exe + Streamlit).
+# Pillow is pinned < 10 because moviepy 1.0.3 uses Image.ANTIALIAS.
+faster-whisper==1.0.3
+yake==0.4.8
+requests==2.32.3
+moviepy==1.0.3
+Pillow==9.5.0
+numpy==1.26.4
+imageio==2.34.2
+imageio-ffmpeg==0.5.1
+proglog==0.1.10
+python-dotenv==1.0.1
+customtkinter==5.2.2
